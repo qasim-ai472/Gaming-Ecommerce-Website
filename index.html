@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GameVerse Store — Level Up Your Gaming</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Meta -->
+  <meta name="description" content="GameVerse Store — Exclusive accessories, premium collectibles and unbeatable deals.">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav-wrapper">
+    <nav class="navbar container">
+      <a class="logo" href="#">
+        <img src="doownload.jpg" alt="GameVerse logo" />
+        <span>GameVerse</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#accessories">Accessories</a></li>
+        <li><a href="#collectibles">Collectibles</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="searchBtn" aria-label="search">🔍</button>
+        <button id="userBtn" aria-label="user">👤</button>
+        <button id="cartBtn" aria-label="cart">🛒 <span id="cartCount">0</span></button>
+        <button class="hamburger" id="hamburger" aria-label="menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <!-- background layers: sample local image + unsplash as fallback -->
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Level Up Your Gaming Experience</h1>
+        <p>Exclusive accessories, premium collectibles, and unbeatable deals — all in one gaming universe.</p>
+        <div class="hero-ctas">
+          <a href="#accessories" class="btn primary">Shop Now</a>
+          <a href="#offers" class="btn outline">View Offers</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <!-- main illustrative images (floating) -->
+        <!-- sample image from container -->
+        <img class="floating sample-img" src="pexels-a-darmel-7862505.jpg" alt="sample hero artwork (replace for web)">
+        <!-- controller image from Unsplash -->
+        <img class="floating controller" src="pexels-shvets-production-7562029.jpg" alt="game controller">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <main class="container main-body">
+    <section id="accessories" class="products-section">
+      <div class="section-header">
+        <h2>Top Picks This Week</h2>
+        <p>Hand-picked gear for precision, comfort, and style.</p>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- product cards will be inserted here by JS (demo data included) -->
+      </div>
+    </section>
+
+    <!-- COLLECTIBLES CAROUSEL -->
+    <section id="collectibles" class="collectibles-section">
+      <div class="section-header">
+        <h2>Exclusive Game Collectibles</h2>
+        <p>Limited editions and fan-favorites — rotate to discover.</p>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <button class="carousel-arrow left" data-dir="left" aria-label="prev">‹</button>
+        <div class="carousel-track" id="carouselTrack">
+          <!-- slides added by JS -->
+        </div>
+        <button class="carousel-arrow right" data-dir="right" aria-label="next">›</button>
+      </div>
+    </section>
+
+    <!-- PROMOTIONAL BANNER -->
+    <section id="offers" class="promo-banner">
+      <div class="promo-content">
+        <h3>🎮 Flash Sale: Up to 50% Off Gaming Gear — This Weekend Only!</h3>
+        <a href="#accessories" class="btn primary">Grab the Deal</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials container" id="testimonials">
+      <div class="section-header">
+        <h2>What Gamers Say</h2>
+        <p>Real reviews from the GameVerse community.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <img class="avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Alex M">
+          <div class="quote">“GameVerse Store is my go-to place for quality accessories. Delivery is fast and the gear is top-notch!”</div>
+          <div class="meta">— Alex M. <span class="stars">★★★★★</span></div>
+        </div>
+
+        <div class="testimonial-card">
+          <img class="avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya S">
+          <div class="quote">“Loved the collectibles! Great attention to detail and awesome packaging.”</div>
+          <div class="meta">— Priya S. <span class="stars">★★★★☆</span></div>
+        </div>
+
+        <div class="testimonial-card">
+          <img class="avatar" src="https://randomuser.me/api/portraits/men/45.jpg" alt="Jordan R">
+          <div class="quote">“Custom interface is slick. Support helped me set up the perfect combo.”</div>
+          <div class="meta">— Jordan R. <span class="stars">★★★★★</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="logo small" href="#">
+          <img src="doownload.jpg" alt="GameVerse logo">
+          <span>GameVerse Store</span>
+        </a>
+        <p class="tagline">Your Ultimate Gaming Universe.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#accessories">Accessories</a></li>
+          <li><a href="#collectibles">Collectibles</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#" aria-label="facebook"><img src="https://cdn-icons-png.flaticon.com/512/174/174848.png" alt="facebook"></a>
+          <a href="#" aria-label="instagram"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="instagram"></a>
+          <a href="#" aria-label="twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="twitter"></a>
+          <a href="#" aria-label="discord"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="discord"></a>
+        </div>
+        <p class="copyright">© 2025 GameVerse Store. All rights reserved.</p>
+      </div>
+    </div>
+    <button id="scrollTop" title="Scroll to top">↑</button>
+  </footer>
+
+  <!-- Main script -->
+  <script src="scripts.js" defer></script>
+</body>
+</html>
